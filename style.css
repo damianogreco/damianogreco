@@ -1,0 +1,36 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #f6f5f1;
+  color: #292e31;
+  font: 1.125rem/1.55 "Helvetica Neue", Arial, sans-serif;
+}
+.wrap { max-width: 74rem; margin: auto; padding: 0 clamp(1rem, 2.5vw, 2rem); }
+header {
+  background: linear-gradient(115deg, #142a3599, transparent 70%), #415b68 url("./Website_Damiano/Capri.jpg") center / cover;
+  min-height: clamp(9rem, 21vw, 17rem);
+  padding: clamp(1rem, 3vw, 2rem);
+  color: white;
+}
+h1 { margin: 0; font-size: clamp(2rem, 4vw, 3rem); font-weight: 500; }
+nav { display: flex; flex-wrap: wrap; border-bottom: 1px solid #c6ccc9; }
+nav a { padding: .55rem .8rem; color: #264e62; text-decoration: none; border-bottom: 3px solid transparent; }
+nav a[aria-current], nav a:hover { border-color: #32637a; }
+main { padding: 1.1rem 0; }
+.profile { display: grid; align-items: start; grid-template-columns: minmax(0, 23rem) minmax(0, 1fr); gap: clamp(1rem, 1.8vw, 1.5rem); }
+.profile img { display: block; width: 100%; height: auto; }
+p { margin: 0 0 .65rem; }
+address { font-style: normal; }
+h2, h3 { color: #233e4b; line-height: 1.25; margin: 0 0 .6rem; }
+h2 { font-size: 1.6rem; }
+h3 { font-size: 1.18rem; }
+section + section, ul + h3 { margin-top: 1.25rem; }
+ul, ol { padding-left: 1.65rem; margin: 0; }
+li + li { margin-top: .3rem; }
+a { color: #215e7b; }
+footer { border-top: 1px solid #c6ccc9; padding: .7rem 0 1rem; }
+@media (max-width: 44rem) {
+  .profile { grid-template-columns: 1fr; }
+  .profile img { max-width: 23rem; }
+  nav a { padding: .45rem .6rem; }
+}
