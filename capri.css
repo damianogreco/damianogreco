@@ -27,7 +27,7 @@ nav a:hover, nav [aria-current] { border-color: #175d89; color: #163b5c; }
 nav a:last-child { margin-left: auto; }
 main { padding: 1.5rem 0; max-width: 920px; }
 .home main { max-width: none; }
-.profile { display: grid; grid-template-columns: min(36%, 380px) 1fr; gap: 28px; align-items: start; }
+.profile { display: grid; grid-template-columns: min(34%, 340px) 1fr; gap: 28px; align-items: start; }
 img { width: 100%; height: auto; border-radius: 5px; box-shadow: 0 4px 14px #163b5c24; }
 p { margin: 0 0 .8rem; }
 .profile h2 { font-size: 1.45rem; margin: 1rem 0 .3rem; }
@@ -52,9 +52,13 @@ article:target { background-color: #f3f8fc; }
 @media (max-width: 720px) {
   .wrap { width: 92%; }
   .profile { grid-template-columns: 1fr; gap: 1.25rem; }
-  img { width: min(100%, 340px); justify-self: center; }
+  img { width: min(90%, 300px); justify-self: center; }
   nav a { padding: .45rem 0; }
   main { padding: 1rem 0; }
   h2 { font-size: 1.55rem; }
   body { font-size: 1.0625rem; }
 }
+
+.interests { margin: .5rem 0 1rem; }
+.interests li + li { margin-top: .15rem; }
+.home footer { justify-content: flex-end; }
